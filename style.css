@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a2e;
+  color: white;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+button {
+  padding: 16px 32px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 999px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+
+h1.visivel {
+  opacity: 1;
+}
+
+.coracao {
+  position: fixed;
+  top: -2rem;
+  animation: cair linear forwards;
+}
+
+@keyframes cair {
+  to { transform: translateY(110vh); }
+}
